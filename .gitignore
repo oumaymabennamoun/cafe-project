@@ -1,0 +1,17 @@
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+
+# Database
+cafe.db
+
+# IDEs
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
